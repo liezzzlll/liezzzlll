@@ -5,7 +5,7 @@
   const status = find(".journal-status");
   let stops;
   try {
-    const response = await fetch(new URL("assets/data/travel-journal.json", root));
+    const response = await fetch(new URL("assets/data/2026-bbzl-wrapped.json", root));
     if (!response.ok) throw new Error("Could not load stops");
     stops = await response.json();
   } catch {
@@ -38,7 +38,7 @@
     const stop = visible[index];
     find("h2").textContent = stop.name;
     find("time").textContent = stop.dates;
-    find(".place").textContent = stop.place === stop.name ? stop.trip : stop.place;
+    find(".place").textContent = [stop.place === stop.name ? stop.event : stop.place, ...stop.activities].filter(Boolean).join(" · ");
     find(".caption").textContent = stop.caption;
     image.hidden = !stop.photo;
     placeholder.hidden = !!stop.photo;
@@ -52,38 +52,63 @@
     find("#prev").disabled = index === 0;
     find("#next").disabled = index === visible.length - 1;
     for (const [item, marker] of markers) {
-      const active = item === stop;
+      const active = item.includes(stop);
       marker.setStyle({fillColor:active ? "#b64134" : "#126c72", weight:active ? 4 : 2});
       marker.setRadius(active ? 11 : 7);
       if (active) marker.bringToFront();
     }
-    if (moveMap && map) map.setView(stop.position, Math.max(map.getZoom(), 9));
+    if (moveMap && map && stop.position) map.setView(stop.position, Math.max(map.getZoom(), 9));
   }
 
-  function showTrip(trip, initialName) {
-    visible = trip === "All trips" ? stops : stops.filter(stop => stop.trip === trip);
-    tripButtons.forEach(button => button.setAttribute("aria-pressed", button.textContent === trip));
+  let country = "All countries";
+  const activity = find(".activity");
+  function label(stop) {
+    return stop.name + " · " + stop.dates.split(" - ")[0];
+  }
+  function render() {
+    visible = stops.filter(stop =>
+      (country === "All countries" || stop.country === country) &&
+      (activity.value === "All activities" || stop.activities.includes(activity.value))
+    );
+    tripButtons.forEach(button => button.setAttribute("aria-pressed", button.textContent === country));
     for (const marker of markers.values()) marker.remove();
     markers.clear();
     strip.replaceChildren();
+    find(".postcard").hidden = !visible.length;
+    find(".event-count").textContent = visible.length ? visible.length + (visible.length === 1 ? " event" : " events") : "No events match these filters.";
+    const groups = new Map();
     visible.forEach((stop, index) => {
       const button = document.createElement("button");
       button.type = "button";
-      button.textContent = stop.name;
+      button.textContent = label(stop);
       button.onclick = () => select(index, true);
       strip.append(button);
-      if (map) {
-        const marker = L.circleMarker(stop.position, {color:"#fff8e8", fillOpacity:1}).addTo(map);
-        marker.bindTooltip(stop.name);
-        marker.on("click", () => select(index, true));
-        markers.set(stop, marker);
+      if (stop.position) {
+        const key = stop.position.join(",");
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(stop);
       }
     });
-    if (map) map.fitBounds(visible.map(stop => stop.position), {padding:[28,28], maxZoom:12});
-    select(Math.max(0, visible.findIndex(stop => stop.name === initialName)), false);
+    find(".atlas").hidden = !map || !groups.size;
+    find(".journal-spread").style.gridTemplateColumns = find(".atlas").hidden ? "1fr" : "";
+    if (map && groups.size) {
+      map.invalidateSize();
+      for (const group of groups.values()) {
+        const marker = L.circleMarker(group[0].position, {color:"#fff8e8", fillOpacity:1}).addTo(map);
+        marker.bindTooltip(group.length === 1 ? group[0].name : group.length + " events · click to cycle");
+        marker.on("click", () => {
+          const next = (group.indexOf(visible[current]) + 1) % group.length;
+          select(visible.indexOf(group[next]), true);
+        });
+        markers.set(group, marker);
+      }
+      map.fitBounds([...groups.values()].map(group => group[0].position), {padding:[28,28], maxZoom:12});
+    }
+    if (visible.length) select(0, false);
   }
-  tripButtons.forEach(button => { button.onclick = () => showTrip(button.textContent); });
+  tripButtons.forEach(button => { button.onclick = () => { country = button.textContent; render(); }; });
+  activity.onchange = render;
   find("#prev").onclick = () => select(current - 1, true);
   find("#next").onclick = () => select(current + 1, true);
-  showTrip("Philippines", "Siquijor");
+  render();
 })();

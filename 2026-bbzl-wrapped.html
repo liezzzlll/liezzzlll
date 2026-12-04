@@ -1,0 +1,28 @@
+---
+layout: default
+full-width: true
+title: 2026 bbzl wrapped
+permalink: /2026-bbzl-wrapped/
+---
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="{{ '/assets/css/travel-journal.css' | relative_url }}">
+<section id="travel-journal" data-root="{{ '/' | relative_url }}">
+  <header><h1>2026 bbzl <em>wrapped</em></h1></header>
+  <div class="year-filters">
+    <nav class="trips" aria-label="Country"><button type="button">All countries</button><button type="button">United States</button><button type="button">Philippines</button><button type="button">Italy</button><button type="button">International transit</button></nav>
+    <label>Activity <select class="activity"><option>All activities</option><option>Performance</option><option>Music & festivals</option><option>Outdoors</option><option>Celebrations</option><option>Seasonal outings</option><option>Travel</option></select></label>
+  </div>
+  <p class="event-count" role="status"></p>
+  <div class="journal-spread">
+    <div class="atlas"><div id="journal-map" aria-label="Map of events"></div><small>Approximate stop locations</small></div>
+    <article class="postcard" aria-live="polite">
+      <div class="photo-mount"><span>Photo goes here</span><img hidden alt=""></div>
+      <h2></h2><time></time><p class="place"></p><p class="caption"></p>
+      <div class="paging"><button type="button" id="prev">Previous stop</button><button type="button" id="next">Next stop</button></div>
+    </article>
+  </div>
+  <nav class="stop-strip" aria-label="Events in date order"></nav>
+  <p class="journal-status" role="status"></p><noscript>Enable JavaScript to explore the year in review.</noscript>
+</section>
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="{{ '/assets/js/travel-journal.js' | relative_url }}"></script>

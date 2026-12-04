@@ -25,3 +25,9 @@
 #travel-journal .stop-strip button { font-size:.95rem; }
 #travel-journal .journal-status:empty { display:none; }
 @media(max-width:720px) { .journal-spread { grid-template-columns:1fr; } #journal-map { height:32vh; min-height:210px; } }
+
+#travel-journal .year-filters { display:flex; flex-wrap:wrap; gap:.7rem 1.4rem; justify-content:center; align-items:center; margin:1.4rem 0 .4rem; }
+#travel-journal .trips { flex-wrap:wrap; margin:0; }
+#travel-journal .activity { font:inherit; padding:.35em; background:#fff9e9; border:1px solid #aa9681; border-radius:4px; }
+#travel-journal .event-count { text-align:center; margin:.5rem 0 1rem; }
+#travel-journal .stop-strip { max-height:17rem; overflow:auto; }

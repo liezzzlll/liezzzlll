@@ -13,6 +13,12 @@ permalink: /2026-bbzl-wrapped/
     <section class="billing"><h2>Behind the decks &amp; on stage</h2>
       <p class="lead-stat"><strong>8</strong> performance events</p>
       <p>I DJ’d at seven events and performed a pole piece to a track I produced.</p>
+<div class="performance-photos">
+<figure><a href="{{ '/assets/img/wrapped-2026/events/2026-10-03-not-h3re-friends.webp' | relative_url }}"><img width="899" height="1200" src="{{ '/assets/img/wrapped-2026/events/2026-10-03-not-h3re-friends.webp' | relative_url }}" alt="bbzl at the decks under the red lights at SOE"></a><figcaption>NOT H3RE & Friends</figcaption></figure>
+<figure><a href="{{ '/assets/img/wrapped-2026/at-the-decks.webp' | relative_url }}"><img width="900" height="1200" src="{{ '/assets/img/wrapped-2026/at-the-decks.webp' | relative_url }}" alt="Two DJs sharing the booth under a colorful projection"></a><figcaption>In the booth</figcaption></figure>
+<figure><a href="{{ '/assets/img/wrapped-2026/events/2026-04-15-splash-showcase-high-times.webp' | relative_url }}"><img width="800" height="1200" src="{{ '/assets/img/wrapped-2026/events/2026-04-15-splash-showcase-high-times.webp' | relative_url }}" alt="bbzl performing on pole in pink heels at Splash Showcase"></a><figcaption>Splash Showcase</figcaption></figure>
+<figure><a href="{{ '/assets/img/wrapped-2026/outdoor-lyra.webp' | relative_url }}"><img width="551" height="1200" src="{{ '/assets/img/wrapped-2026/outdoor-lyra.webp' | relative_url }}" alt="An inverted lyra pose on an outdoor rig among bamboo"></a><figcaption>On the lyra</figcaption></figure>
+</div>
       <details><summary>My 2026 performance credits</summary><ul class="credits"><li><time>11/21/2026</time><span><strong>DJ&#x27;d GLOW Fest</strong><br>Returning GLOW Fest DJ · GLOW Fitness</span></li>
 <li><time>11/19/2026</time><span><strong>Low End Legion at SOE</strong><br>One-hour DJ set · SOE</span></li>
 <li><time>10/24/2026</time><span><strong>DJ&#x27;d a 65th birthday party</strong><br>Private birthday DJ set · Apex, NC</span></li>
@@ -43,6 +49,11 @@ permalink: /2026-bbzl-wrapped/
     </div>
     <aside class="reflection"><h2>The things I couldn’t count</h2><p>I wrote down the date of the Lovesick Showcase and what I played. The part I keep coming back to is looking up and seeing my friends there. I’m saving a little room here to write about that.</p></aside>
   </div>
+  <template id="event-photo-files">
+    {% for file in site.static_files %}{% if file.path contains '/assets/img/wrapped-2026/events/' %}
+    <span data-file="{{ file.path | escape }}"></span>
+    {% endif %}{% endfor %}
+  </template>
   <div class="explorer" hidden>
   <div class="year-filters">
     <nav class="trips" aria-label="Country"><button type="button">All countries</button><button type="button">United States</button><button type="button">Philippines</button><button type="button">Italy</button><button type="button">International transit</button></nav>

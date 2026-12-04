@@ -50,3 +50,9 @@
 .overview .reflection { padding:1rem clamp(10px,3vw,30px); border-left:3px solid #dc99b7; margin:1.5rem 0; font-style:italic; }
 #travel-journal .journeys button { display:block; color:#842456; text-decoration:underline; }
 .explorer { scroll-margin-top:6rem; }
+
+.performance-photos { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(8px,1.5vw,16px); margin:1.4rem 0; }
+.performance-photos figure { margin:0; background:#fffafd; padding:5px; box-shadow:0 2px 7px #66284722; }
+.performance-photos img { display:block; width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; }
+.performance-photos figcaption { color:#63334f; font:italic .95rem/1.25 Georgia,serif; padding:.5em .2em; }
+@media(max-width:650px) { .performance-photos { grid-template-columns:repeat(2,minmax(0,1fr)); } }

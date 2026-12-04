@@ -24,6 +24,12 @@
     find(".atlas").hidden = true;
     find(".journal-spread").style.gridTemplateColumns = "1fr";
   }
+  const eventPhotos = new Map();
+  for (const entry of find("#event-photo-files").content.querySelectorAll("[data-file]")) {
+    const path = entry.dataset.file.replace(/^\//, "");
+    const match = path.split("/").pop().match(/^(.+)\.(?:jpe?g|png|webp)$/i);
+    if (match) eventPhotos.set(match[1].toLowerCase(), path);
+  }
   const markers = new Map();
   const strip = find(".stop-strip");
   const tripButtons = [...journal.querySelectorAll(".trips button")];
@@ -37,14 +43,15 @@
     current = index;
     const stop = visible[index];
     find(".postcard h2").textContent = stop.name;
-    find("time").textContent = stop.dates;
+    find(".postcard time").textContent = stop.dates;
     find(".place").textContent = [stop.place === stop.name ? stop.event : stop.place, ...stop.activities].filter(Boolean).join(" · ");
     find(".caption").textContent = stop.caption;
-    image.hidden = !stop.photo;
-    placeholder.hidden = !!stop.photo;
-    if (stop.photo) {
+    const photo = stop.photo || eventPhotos.get(stop.photoKey);
+    image.hidden = !photo;
+    placeholder.hidden = !!photo;
+    if (photo) {
       image.alt = stop.alt || stop.place;
-      image.src = new URL(stop.photo, root).href;
+      image.src = new URL(photo, root).href;
     } else {
       image.removeAttribute("src");
     }

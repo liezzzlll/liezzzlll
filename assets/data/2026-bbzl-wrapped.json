@@ -14,7 +14,8 @@
       -78.94
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-01-24-snowboard-trip"
   },
   {
     "event": "Lovesick Showcase",
@@ -31,7 +32,8 @@
       -77.95
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-02-07-lovesick-showcase"
   },
   {
     "event": "Snowboard Trip",
@@ -48,7 +50,8 @@
       -78.94
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-02-27-snowboard-trip"
   },
   {
     "event": "Splash Showcase: High Times",
@@ -65,7 +68,8 @@
       -77.93
     ],
     "photo": "",
-    "alt": ""
+    "alt": "bbzl performing on pole in pink heels at Splash Showcase",
+    "photoKey": "2026-04-15-splash-showcase-high-times"
   },
   {
     "event": "DJ'd a Grand Opening",
@@ -82,7 +86,8 @@
       -77.94
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-04-18-dj-d-a-grand-opening"
   },
   {
     "event": "Forbidden Kingdom",
@@ -99,7 +104,8 @@
       -81.09
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-04-24-forbidden-kingdom-savannah-ga"
   },
   {
     "event": "Forbidden Kingdom",
@@ -116,7 +122,8 @@
       -81.38
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-04-24-forbidden-kingdom-orlando-florida"
   },
   {
     "event": "Casual Campout",
@@ -133,7 +140,8 @@
       -78.44
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-05-01-casual-campout"
   },
   {
     "event": "My Birthday!!!!",
@@ -151,7 +159,8 @@
       -77.94
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-05-09-my-birthday"
   },
   {
     "event": "Whitney's Birthday Splash Showcase & DJ'd at Open Deck",
@@ -168,7 +177,8 @@
       -77.93
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-06-02-whitney-s-birthday-splash-showcase-dj-d-at-open-deck"
   },
   {
     "event": "Bonnaroo Music Festival",
@@ -185,7 +195,8 @@
       -86.05
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-06-10-bonnaroo-music-festival"
   },
   {
     "event": "Mel's Bachelorette",
@@ -202,7 +213,8 @@
       -77.91
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-06-19-mel-s-bachelorette"
   },
   {
     "event": "Month long Philippines trip",
@@ -216,7 +228,8 @@
     "caption": "Long journey to the Philippines. Flight path was RDU --> JFK --> Hong Kong --> Cebu! We met up with Russell in HongKong! ",
     "position": null,
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-07-01-month-long-philippines-trip"
   },
   {
     "event": "Month long Philippines trip",
@@ -233,24 +246,26 @@
       123.91
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-07-03-cebu"
   },
   {
     "event": "Month long Philippines trip",
     "name": "Siargao",
-    "place": "Eddie’s Beach Resort Siargao",
+    "place": "Eddieâ€™s Beach Resort Siargao",
     "dates": "7/5/2026 - 7/10/2026",
     "country": "Philippines",
     "activities": [
       "Travel"
     ],
-    "caption": "Five nights on Siargao, with Eddie’s Beach Resort as our home base. Next up was a flight back to Cebu to catch the Siquijor ferry.",
+    "caption": "Five nights on Siargao, with Eddieâ€™s Beach Resort as our home base. Next up was a flight back to Cebu to catch the Siquijor ferry.",
     "position": [
       9.78,
       126.15
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-07-05-siargao"
   },
   {
     "event": "Month long Philippines trip",
@@ -261,13 +276,14 @@
     "activities": [
       "Travel"
     ],
-    "caption": "Our home base on Siquijor. Kat & Blake’s engagement party on July 11 and fiesta on July 16–17 made this a week of celebrations!",
+    "caption": "Our home base on Siquijor. Kat & Blakeâ€™s engagement party on July 11 and fiesta on July 16â€“17 made this a week of celebrations!",
     "position": [
       9.26,
       123.63
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-07-10-siquijor"
   },
   {
     "event": "Month long Philippines trip",
@@ -284,7 +300,8 @@
       124.16
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-07-18-bohol"
   },
   {
     "event": "Month long Philippines trip",
@@ -301,7 +318,8 @@
       124.65
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-07-19-cagayan-de-oro"
   },
   {
     "event": "Month long Philippines trip",
@@ -318,7 +336,8 @@
       125.68
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-07-22-panabo"
   },
   {
     "event": "Month long Philippines trip",
@@ -335,7 +354,8 @@
       125.61
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-07-22-davao-city"
   },
   {
     "event": "Month long Philippines trip",
@@ -349,7 +369,8 @@
     "caption": "Long journey back home Cebu --> Hong Kong --> JFK (12 hr layover) --> RDU --> Drive back to Wilmington (2 hrs) I'm so glad Grace picked me up when I got to JFK!! and then we even surfed when we go to her home in Long Island hahaha, I was so exhausted, but I was grateful to be able to surf, shower, nap, before heading back home. A nice microdose back to reality",
     "position": null,
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-07-30-month-long-philippines-trip"
   },
   {
     "event": "Family visits",
@@ -366,7 +387,8 @@
       -77.94
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-08-21-family-visits"
   },
   {
     "event": "Carolina Open Air for Katty's Birthday",
@@ -384,7 +406,8 @@
       -80.8
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-08-28-carolina-open-air-for-katty-s-birthday"
   },
   {
     "event": "Secret Dreams Music and Arts Festival",
@@ -401,7 +424,8 @@
       -81.63
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-09-02-secret-dreams-music-and-arts-festival"
   },
   {
     "event": "Secret Dreams Music and Arts Festival",
@@ -418,7 +442,8 @@
       -82.8
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-09-03-secret-dreams-music-and-arts-festival"
   },
   {
     "event": "Crankdat",
@@ -435,7 +460,8 @@
       -77.95
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-09-12-crankdat"
   },
   {
     "event": "Key West with Whitney",
@@ -452,7 +478,8 @@
       -81.78
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-09-16-key-west-with-whitney"
   },
   {
     "event": "SUP",
@@ -469,7 +496,8 @@
       -77.95
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-09-26-sup"
   },
   {
     "event": "NOT H3RE & Friends",
@@ -486,7 +514,8 @@
       -77.95
     ],
     "photo": "",
-    "alt": ""
+    "alt": "bbzl at the decks under the red lights at SOE",
+    "photoKey": "2026-10-03-not-h3re-friends"
   },
   {
     "event": "Olivia Rodgrigo Concert",
@@ -503,7 +532,8 @@
       -80.84
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-10-07-olivia-rodgrigo-concert"
   },
   {
     "event": "Trampled by Turtles",
@@ -520,7 +550,8 @@
       -77.94
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-10-08-trampled-by-turtles"
   },
   {
     "event": "Seven Stars Festival",
@@ -534,7 +565,8 @@
     "caption": "Left Trampled by Turtles early, finished packing up, took a quick nap, and started my 5 hr communite to VA! Meeting up at our friend's house since I'm leaving my car at her house and riding in with a friend!",
     "position": null,
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-10-08-seven-stars-festival"
   },
   {
     "event": "Seven Stars Festival",
@@ -551,7 +583,8 @@
       -78.91
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-10-09-seven-stars-festival"
   },
   {
     "event": "A very fall era",
@@ -568,7 +601,8 @@
       -77.89
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-10-16-a-very-fall-era"
   },
   {
     "event": "A very fall era",
@@ -585,7 +619,8 @@
       -78.71
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-10-18-a-very-fall-era"
   },
   {
     "event": "A very fall era",
@@ -602,7 +637,8 @@
       -77.89
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-10-19-a-very-fall-era"
   },
   {
     "event": "DJ'd a 65th birthday party",
@@ -620,7 +656,8 @@
       -78.85
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-10-24-dj-d-a-65th-birthday-party"
   },
   {
     "event": "Alleycvt",
@@ -637,7 +674,8 @@
       -77.95
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-10-30-alleycvt"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -651,12 +689,13 @@
     "caption": "Headed to Italy! flight path was RDU --> Reykjavic Iceland --> Rome",
     "position": null,
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-10-31-italy-for-mel-spencer-s-wedding"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
-    "name": "UNA Hotels Decò Roma",
-    "place": "UNA Hotels Decò Roma",
+    "name": "UNA Hotels DecÃ² Roma",
+    "place": "UNA Hotels DecÃ² Roma",
     "dates": "11/1/2026 - 11/3/2026",
     "country": "Italy",
     "activities": [
@@ -668,7 +707,8 @@
       12.499
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-01-una-hotels-deca2-roma"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -685,7 +725,8 @@
       12.453
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-02-vatican-museums"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -702,24 +743,26 @@
       12.4545
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-02-sistine-chapel"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
-    "name": "St. Peter’s Basilica",
-    "place": "St. Peter’s Basilica",
+    "name": "St. Peterâ€™s Basilica",
+    "place": "St. Peterâ€™s Basilica",
     "dates": "11/2/2026",
     "country": "Italy",
     "activities": [
       "Travel"
     ],
-    "caption": "St. Peter’s was the last stop on our Vatican tour. A whole morning of art and architecture in one tiny country.",
+    "caption": "St. Peterâ€™s was the last stop on our Vatican tour. A whole morning of art and architecture in one tiny country.",
     "position": [
       41.9022,
       12.4539
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-02-st-peteratms-basilica"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -736,7 +779,8 @@
       12.501
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-03-roma-termini"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -753,7 +797,8 @@
       12.711
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-03-foligno-railway-station"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -770,7 +815,8 @@
       12.39
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-03-perugia"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -788,7 +834,8 @@
       12.13
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-03-villa-san-crispolto"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -805,7 +852,8 @@
       12.62
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-06-assisi"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -822,12 +870,13 @@
       11.249
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-07-hotel-croce-di-malta"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
-    "name": "Galleria dell’Accademia",
-    "place": "Galleria dell’Accademia",
+    "name": "Galleria dellâ€™Accademia",
+    "place": "Galleria dellâ€™Accademia",
     "dates": "11/8/2026",
     "country": "Italy",
     "activities": [
@@ -839,7 +888,8 @@
       11.259
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-08-galleria-dellatmaccademia"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -856,7 +906,8 @@
       12.496
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-09-opera-theater-relais"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -873,7 +924,8 @@
       12.493
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-10-monti"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -890,7 +942,8 @@
       12.25
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-11-rome-fiumicino-airport"
   },
   {
     "event": "Low End Legion SOE event",
@@ -907,7 +960,8 @@
       -77.95
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-19-low-end-legion-at-soe"
   },
   {
     "event": "DJ'd GLOW Fest",
@@ -924,6 +978,7 @@
       -78.64
     ],
     "photo": "",
-    "alt": ""
+    "alt": "",
+    "photoKey": "2026-11-21-dj-d-glow-fest"
   }
 ]

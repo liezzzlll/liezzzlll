@@ -36,7 +36,7 @@
   function select(index, moveMap) {
     current = index;
     const stop = visible[index];
-    find("h2").textContent = stop.name;
+    find(".postcard h2").textContent = stop.name;
     find("time").textContent = stop.dates;
     find(".place").textContent = [stop.place === stop.name ? stop.event : stop.place, ...stop.activities].filter(Boolean).join(" · ");
     find(".caption").textContent = stop.caption;
@@ -53,7 +53,7 @@
     find("#next").disabled = index === visible.length - 1;
     for (const [item, marker] of markers) {
       const active = item.includes(stop);
-      marker.setStyle({fillColor:active ? "#b64134" : "#126c72", weight:active ? 4 : 2});
+      marker.setStyle({fillColor:active ? "#9e2762" : "#67416e", weight:active ? 4 : 2});
       marker.setRadius(active ? 11 : 7);
       if (active) marker.bringToFront();
     }
@@ -110,5 +110,21 @@
   activity.onchange = render;
   find("#prev").onclick = () => select(current - 1, true);
   find("#next").onclick = () => select(current + 1, true);
-  render();
+  function switchView(explore) {
+    find(".overview").hidden = explore;
+    find(".explorer").hidden = !explore;
+    find("#overview-tab").setAttribute("aria-pressed", !explore);
+    find("#map-tab").setAttribute("aria-pressed", explore);
+    if (explore) render();
+  }
+  find("#overview-tab").onclick = () => switchView(false);
+  find("#map-tab").onclick = () => switchView(true);
+  journal.querySelectorAll("[data-country]").forEach(button => {
+    button.onclick = () => {
+      country = button.dataset.country;
+      activity.value = "All activities";
+      switchView(true);
+      find(".explorer").scrollIntoView({block:"start"});
+    };
+  });
 })();

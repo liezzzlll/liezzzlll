@@ -24,6 +24,7 @@ baseurl: "/liezzzlll"
 navbar-links:
   About Me: "aboutme"
   Live Shows: "shows-map.html"
+  Travel Journal: "travel-journal/"
   Images:
     - Drawings: "drawings"
     - Paintings: "paintings" 

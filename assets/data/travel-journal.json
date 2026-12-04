@@ -1,0 +1,275 @@
+[
+  {
+    "trip": "Philippines",
+    "name": "Cebu",
+    "place": "Seda Ayala Center Cebu",
+    "dates": "7/3/2026 - 7/5/2026",
+    "caption": "First home base after the long journey from Wilmington! Two nights in Cebu before flying to Siargao. We passed through Cebu again on July 10 and July 30.",
+    "position": [
+      10.32,
+      123.91
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Philippines",
+    "name": "Siargao",
+    "place": "Eddie’s Beach Resort Siargao",
+    "dates": "7/5/2026 - 7/10/2026",
+    "caption": "Five nights on Siargao, with Eddie’s Beach Resort as our home base. Next up was a flight back to Cebu to catch the Siquijor ferry.",
+    "position": [
+      9.78,
+      126.15
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Philippines",
+    "name": "Siquijor",
+    "place": "Islanders Paradise Beach",
+    "dates": "7/10/2026 - 7/18/2026",
+    "caption": "Our home base on Siquijor. Kat & Blake’s engagement party on July 11 and fiesta on July 16–17 made this a week of celebrations!",
+    "position": [
+      9.26,
+      123.63
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Philippines",
+    "name": "Bohol",
+    "place": "Bohol",
+    "dates": "7/18/2026",
+    "caption": "Ferry connection on the journey from Siquijor to Cagayan de Oro. This little stop belongs on the map too.",
+    "position": [
+      9.85,
+      124.16
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Philippines",
+    "name": "Cagayan de Oro",
+    "place": "Cagayan de Oro",
+    "dates": "7/19/2026 - 7/22/2026",
+    "caption": "An early arrival after the ferry journey. We stayed with Seth for this stretch before heading to Davao.",
+    "position": [
+      8.48,
+      124.65
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Philippines",
+    "name": "Panabo",
+    "place": "Panabo",
+    "dates": "7/22/2026 - 7/30/2026",
+    "caption": "Panabo was one of our two home bases during the last stretch of the trip.",
+    "position": [
+      7.31,
+      125.68
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Philippines",
+    "name": "Davao City",
+    "place": "Davao City",
+    "dates": "7/22/2026 - 7/30/2026",
+    "caption": "We split the last stretch between Panabo and the condo in Davao. On July 30 it was back to Cebu to start the long journey home.",
+    "position": [
+      7.07,
+      125.61
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "UNA Hotels Decò Roma",
+    "place": "UNA Hotels Decò Roma",
+    "dates": "11/1/2026 - 11/3/2026",
+    "caption": "Our first home base in Rome. Mom had the first night on her reservation, and I had the second. Family trip logistics, hehe.",
+    "position": [
+      41.9,
+      12.499
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "Vatican Museums",
+    "place": "Vatican Museums",
+    "dates": "11/2/2026",
+    "caption": "Wedding-week detour to the Vatican with my parents. First up on our tour were the museums.",
+    "position": [
+      41.906,
+      12.453
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "Sistine Chapel",
+    "place": "Sistine Chapel",
+    "dates": "11/2/2026",
+    "caption": "The part of our Vatican tour where the ceiling gets its own pin.",
+    "position": [
+      41.9029,
+      12.4545
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "St. Peter’s Basilica",
+    "place": "St. Peter’s Basilica",
+    "dates": "11/2/2026",
+    "caption": "St. Peter’s was the last stop on our Vatican tour. A whole morning of art and architecture in one tiny country.",
+    "position": [
+      41.9022,
+      12.4539
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "Roma Termini",
+    "place": "Roma Termini",
+    "dates": "11/3/2026",
+    "caption": "Swapping Rome for Umbria! Our train to Foligno left from here.",
+    "position": [
+      41.901,
+      12.501
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "Foligno railway station",
+    "place": "Foligno railway station",
+    "dates": "11/3/2026",
+    "caption": "Our train connection on the way to Perugia. One stop closer to the wedding!",
+    "position": [
+      42.956,
+      12.711
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "Perugia",
+    "place": "Perugia",
+    "dates": "11/3/2026 - 11/7/2026",
+    "caption": "Perugia started as a connection on our way to the villa. On November 6 we came back for an afternoon to explore after Assisi.",
+    "position": [
+      43.11,
+      12.39
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "Villa San Crispolto",
+    "place": "Villa San Crispolto",
+    "dates": "11/3/2026 - 11/7/2026",
+    "caption": "Mel & Spencer got married here on November 5!! The villa also gets the rehearsal, hog roast dinner, and post-wedding karaoke memories. So much happened at this one pin.",
+    "position": [
+      43.19,
+      12.13
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "Assisi",
+    "place": "Assisi",
+    "dates": "11/6/2026",
+    "caption": "The morning after the wedding, we took the bus to Assisi. A few hours to wander before our afternoon in Perugia.",
+    "position": [
+      43.07,
+      12.62
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "Hotel Croce di Malta",
+    "place": "Hotel Croce di Malta",
+    "dates": "11/7/2026 - 11/9/2026",
+    "caption": "Our Florence home base for the last couple of nights with my parents before my solo stretch in Rome.",
+    "position": [
+      43.774,
+      11.249
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "Galleria dell’Accademia",
+    "place": "Galleria dell’Accademia",
+    "dates": "11/8/2026",
+    "caption": "A Sunday morning museum date in Florence. This was our 10:45 stop.",
+    "position": [
+      43.776,
+      11.259
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "Opera Theater Relais",
+    "place": "Opera Theater Relais",
+    "dates": "11/9/2026 - 11/11/2026",
+    "caption": "Back in Rome, this time solo. My home base for the last two nights of the trip.",
+    "position": [
+      41.901,
+      12.496
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "Monti",
+    "place": "Monti",
+    "dates": "11/10/2026",
+    "caption": "A little work, a little wandering around Monti. My kind of work-cation.",
+    "position": [
+      41.895,
+      12.493
+    ],
+    "photo": "",
+    "alt": ""
+  },
+  {
+    "trip": "Italy",
+    "name": "Rome Fiumicino Airport",
+    "place": "Rome Fiumicino Airport",
+    "dates": "11/11/2026",
+    "caption": "An early taxi to Fiumicino for my 11:25 flight home. Last pin of the wedding trip!",
+    "position": [
+      41.8,
+      12.25
+    ],
+    "photo": "",
+    "alt": ""
+  }
+]

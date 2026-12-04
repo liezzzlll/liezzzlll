@@ -252,13 +252,13 @@
   {
     "event": "Month long Philippines trip",
     "name": "Siargao",
-    "place": "Eddieâ€™s Beach Resort Siargao",
+    "place": "Eddie’s Beach Resort Siargao",
     "dates": "7/5/2026 - 7/10/2026",
     "country": "Philippines",
     "activities": [
       "Travel"
     ],
-    "caption": "Five nights on Siargao, with Eddieâ€™s Beach Resort as our home base. Next up was a flight back to Cebu to catch the Siquijor ferry.",
+    "caption": "Five nights on Siargao, with Eddie’s Beach Resort as our home base. Next up was a flight back to Cebu to catch the Siquijor ferry.",
     "position": [
       9.78,
       126.15
@@ -276,7 +276,7 @@
     "activities": [
       "Travel"
     ],
-    "caption": "Our home base on Siquijor. Kat & Blakeâ€™s engagement party on July 11 and fiesta on July 16â€“17 made this a week of celebrations!",
+    "caption": "Our home base on Siquijor. Kat & Blake’s engagement party on July 11 and fiesta on July 16–17 made this a week of celebrations!",
     "position": [
       9.26,
       123.63
@@ -694,24 +694,6 @@
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
-    "name": "UNA Hotels DecÃ² Roma",
-    "place": "UNA Hotels DecÃ² Roma",
-    "dates": "11/1/2026 - 11/3/2026",
-    "country": "Italy",
-    "activities": [
-      "Travel"
-    ],
-    "caption": "Our first home base in Rome. Mom had the first night on her reservation, and I had the second. Family trip logistics, hehe.",
-    "position": [
-      41.9,
-      12.499
-    ],
-    "photo": "",
-    "alt": "",
-    "photoKey": "2026-11-01-una-hotels-deca2-roma"
-  },
-  {
-    "event": "Italy for Mel & Spencer's Wedding",
     "name": "Vatican Museums",
     "place": "Vatican Museums",
     "dates": "11/2/2026",
@@ -748,14 +730,14 @@
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
-    "name": "St. Peterâ€™s Basilica",
-    "place": "St. Peterâ€™s Basilica",
+    "name": "St. Peter’s Basilica",
+    "place": "St. Peter’s Basilica",
     "dates": "11/2/2026",
     "country": "Italy",
     "activities": [
       "Travel"
     ],
-    "caption": "St. Peterâ€™s was the last stop on our Vatican tour. A whole morning of art and architecture in one tiny country.",
+    "caption": "St. Peter’s was the last stop on our Vatican tour. A whole morning of art and architecture in one tiny country.",
     "position": [
       41.9022,
       12.4539
@@ -766,8 +748,8 @@
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
-    "name": "Roma Termini",
-    "place": "Roma Termini",
+    "name": "Rome, Italy",
+    "place": "Rome, Italy",
     "dates": "11/3/2026",
     "country": "Italy",
     "activities": [
@@ -781,42 +763,6 @@
     "photo": "",
     "alt": "",
     "photoKey": "2026-11-03-roma-termini"
-  },
-  {
-    "event": "Italy for Mel & Spencer's Wedding",
-    "name": "Foligno railway station",
-    "place": "Foligno railway station",
-    "dates": "11/3/2026",
-    "country": "Italy",
-    "activities": [
-      "Travel"
-    ],
-    "caption": "Our train connection on the way to Perugia. One stop closer to the wedding!",
-    "position": [
-      42.956,
-      12.711
-    ],
-    "photo": "",
-    "alt": "",
-    "photoKey": "2026-11-03-foligno-railway-station"
-  },
-  {
-    "event": "Italy for Mel & Spencer's Wedding",
-    "name": "Perugia",
-    "place": "Perugia",
-    "dates": "11/3/2026 - 11/7/2026",
-    "country": "Italy",
-    "activities": [
-      "Travel"
-    ],
-    "caption": "Perugia started as a connection on our way to the villa. On November 6 we came back for an afternoon to explore after Assisi.",
-    "position": [
-      43.11,
-      12.39
-    ],
-    "photo": "",
-    "alt": "",
-    "photoKey": "2026-11-03-perugia"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -857,26 +803,8 @@
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
-    "name": "Hotel Croce di Malta",
-    "place": "Hotel Croce di Malta",
-    "dates": "11/7/2026 - 11/9/2026",
-    "country": "Italy",
-    "activities": [
-      "Travel"
-    ],
-    "caption": "Our Florence home base for the last couple of nights with my parents before my solo stretch in Rome.",
-    "position": [
-      43.774,
-      11.249
-    ],
-    "photo": "",
-    "alt": "",
-    "photoKey": "2026-11-07-hotel-croce-di-malta"
-  },
-  {
-    "event": "Italy for Mel & Spencer's Wedding",
-    "name": "Galleria dellâ€™Accademia",
-    "place": "Galleria dellâ€™Accademia",
+    "name": "Galleria dell’Accademia",
+    "place": "Galleria dell’Accademia",
     "dates": "11/8/2026",
     "country": "Italy",
     "activities": [
@@ -926,24 +854,6 @@
     "photo": "",
     "alt": "",
     "photoKey": "2026-11-10-monti"
-  },
-  {
-    "event": "Italy for Mel & Spencer's Wedding",
-    "name": "Rome Fiumicino Airport",
-    "place": "Rome Fiumicino Airport",
-    "dates": "11/11/2026",
-    "country": "Italy",
-    "activities": [
-      "Travel"
-    ],
-    "caption": "An early taxi to Fiumicino for my 11:25 flight home. Last pin of the wedding trip!",
-    "position": [
-      41.8,
-      12.25
-    ],
-    "photo": "",
-    "alt": "",
-    "photoKey": "2026-11-11-rome-fiumicino-airport"
   },
   {
     "event": "Low End Legion SOE event",

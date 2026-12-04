@@ -69,13 +69,18 @@
 
   let country = "All countries";
   const activity = find(".activity");
-  function label(stop) {
-    return stop.name + " · " + stop.dates.split(" - ")[0];
+  const month = find(".month");
+  function matchesMonth(dates) {
+    if (!month.value) return true;
+    const bounds = dates.split(/\s*[-–]\s*/).map(date => Number(date.split("/")[0]));
+    const selected = Number(month.value);
+    return selected >= bounds[0] && selected <= bounds[bounds.length - 1];
   }
   function render() {
     visible = stops.filter(stop =>
       (country === "All countries" || stop.country === country) &&
-      (activity.value === "All activities" || stop.activities.includes(activity.value))
+      (activity.value === "All activities" || stop.activities.includes(activity.value)) &&
+      matchesMonth(stop.dates)
     );
     tripButtons.forEach(button => button.setAttribute("aria-pressed", button.textContent === country));
     for (const marker of markers.values()) marker.remove();
@@ -87,7 +92,9 @@
     visible.forEach((stop, index) => {
       const button = document.createElement("button");
       button.type = "button";
-      button.textContent = label(stop);
+      button.textContent = stop.name;
+      button.title = stop.dates;
+      button.setAttribute("aria-label", stop.name + ", " + stop.dates);
       button.onclick = () => select(index, true);
       strip.append(button);
       if (stop.position) {
@@ -115,6 +122,7 @@
   }
   tripButtons.forEach(button => { button.onclick = () => { country = button.textContent; render(); }; });
   activity.onchange = render;
+  month.onchange = render;
   find("#prev").onclick = () => select(current - 1, true);
   find("#next").onclick = () => select(current + 1, true);
   function switchView(explore) {
@@ -130,6 +138,7 @@
     button.onclick = () => {
       country = button.dataset.country;
       activity.value = "All activities";
+      month.value = "";
       switchView(true);
       find(".explorer").scrollIntoView({block:"start"});
     };

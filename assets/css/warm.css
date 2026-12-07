@@ -1,0 +1,70 @@
+/* Shared with the tumblresque photo diary. */
+:root {
+  --paper: #fcf7f0;
+  --ink: #52372f;
+  --muted-ink: #785747;
+  --clay: #bb7057;
+  --rule: #e6d5c7;
+  --serif: Georgia, 'Times New Roman', serif;
+}
+body { background: var(--paper); color: var(--ink); font-family: var(--serif); }
+::selection { background: #f2d2bb; color: #402419; }
+a { text-underline-offset: .18em; }
+:focus-visible { outline: 2px solid #93472f; outline-offset: 3px; }
+h1,h2,h3,h4,h5,h6,footer,.navbar-custom,.blog-tags,
+.post-preview .post-meta,.intro-header .post-heading .post-meta,
+.pagination .page-item .page-link,.btn { font-family: var(--serif); }
+.navbar-custom .navbar-brand { font: italic 1.55rem/1.2 var(--serif); letter-spacing: -.045em; }
+.navbar-custom .navbar-nav .nav-item,
+.navbar-custom .navbar-nav .nav-link,
+.navbar-custom .nav-item.dropdown .dropdown-menu .dropdown-item {
+  font: 400 1rem/1.5 var(--serif);
+  text-transform: none;
+  letter-spacing: .01em;
+}
+.navbar-custom .nav-item.dropdown .dropdown-menu { background: var(--paper); border-color: var(--rule); }
+.navbar-custom .nav-item.dropdown .dropdown-menu .dropdown-item:hover,
+.navbar-custom .nav-item.dropdown .dropdown-menu .dropdown-item:focus { background: #f3e5d7; }
+.intro-header .page-heading h1,.intro-header .post-heading h1,
+.post-preview .post-title {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -.045em;
+  overflow-wrap: anywhere;
+}
+.intro-header .page-heading h1 { font-size: clamp(3rem,6.1vw,5.75rem); }
+.intro-header .post-heading h1 { font-size: clamp(2.7rem,5.4vw,4.9rem); }
+.post-preview .post-title { font-size: clamp(2rem,3.1vw,2.75rem); }
+.intro-header:not(.big-img) h1::after {
+  content: '✦'; color: var(--clay); font: normal .4em var(--serif);
+  vertical-align: super; margin-left: .3em;
+}
+.intro-header .page-heading .page-subheading,
+.intro-header .post-heading .post-subheading,.post-preview .post-subtitle {
+  font: italic 400 1.3rem/1.45 var(--serif);
+  letter-spacing: normal;
+}
+.intro-header:not(.big-img) .post-heading .post-meta,
+.intro-header:not(.big-img) .page-subheading,
+.intro-header:not(.big-img) .post-subheading,
+.post-preview .post-meta,.post-preview .post-subtitle,blockquote,.blog-tags { color: var(--muted-ink); }
+.post-preview,footer,hr,.pagination .page-item .page-link { border-color: var(--rule); }
+hr.small { border-color: var(--clay); }
+.post-preview .post-image img { filter: sepia(.23) saturate(.88) contrast(.86) brightness(1.055); }
+.post-preview .post-entry .post-read-more { font-style: italic; color: #93472f; }
+.blog-post p,.post-entry { line-height: 1.7; }
+blockquote { border-left-color: var(--clay); }
+.pagination .page-item .page-link { background: var(--paper); text-transform: none; font-size: 1rem; }
+.btn-primary,.btn-primary:focus,.btn-primary:hover { background-color: #93472f; border-color: #93472f; }
+#nav-search-input,#nav-search-input:focus { background: var(--paper); color: var(--ink); box-shadow: none; }
+#nav-search-input::placeholder { color: var(--muted-ink); }
+#beautifuljekyll-search-overlay { font-family: var(--serif); background: rgba(50,32,24,.96); }
+@media (max-width: 400px) {
+  .navbar-custom .navbar-brand { font-size: 1.2rem; }
+}
+.home-logo { text-align: center; margin: 2rem auto; }
+.home-logo img { width: min(66vw, 310px); height: auto; }
+body:has(.home-logo) header.header-section { display: none; }
+body:has(.home-logo) > main { padding-top: 6rem; }

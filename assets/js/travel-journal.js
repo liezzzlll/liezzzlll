@@ -22,7 +22,6 @@
   } else {
     status.textContent = "The map could not load. Choose a stop below to explore the postcards.";
     find(".atlas").hidden = true;
-    find(".journal-spread").style.gridTemplateColumns = "1fr";
   }
   const eventPhotos = new Map();
   for (const entry of find("#event-photo-files").content.querySelectorAll("[data-file]")) {
@@ -30,6 +29,19 @@
     const match = path.split("/").pop().match(/^(.+)\.(?:jpe?g|png|webp)$/i);
     if (match) eventPhotos.set(match[1].toLowerCase(), path);
   }
+  const player = find(".set-player");
+  const markerStyle = {color:"#fff7fb", fillColor:"#421936", fillOpacity:1, weight:2, radius:8};
+  const selectedStyle = {...markerStyle, fillColor:"#b1135a", weight:3, radius:11};
+  const postcard = find(".postcard");
+  postcard.addEventListener("close", () => {
+    player.replaceChildren();
+    strip.querySelector('[aria-pressed="true"]')?.setAttribute("aria-pressed", "false");
+    for (const marker of markers.values()) {
+      marker.setStyle(markerStyle);
+    }
+  });
+  const extraPhotos = document.createElement("div");
+  find(".photo-mount").after(extraPhotos);
   const markers = new Map();
   const strip = find(".stop-strip");
   const tripButtons = [...journal.querySelectorAll(".trips button")];
@@ -37,15 +49,30 @@
   const placeholder = find(".photo-mount span");
   image.onerror = () => { image.hidden = true; placeholder.hidden = false; };
   let visible = [];
-  let current = 0;
+  let current = -1;
 
-  function select(index, moveMap) {
+  function select(index) {
     current = index;
     const stop = visible[index];
     find(".postcard h2").textContent = stop.name;
     find(".postcard time").textContent = stop.dates;
     find(".place").textContent = [stop.place === stop.name ? stop.event : stop.place, ...stop.activities].filter(Boolean).join(" · ");
     find(".caption").textContent = stop.caption;
+    player.replaceChildren();
+    if (stop.soundcloud === "trappybbzl-set") {
+      player.append(find("#trappybbzl-set").content.cloneNode(true));
+    }
+    extraPhotos.replaceChildren();
+    for (const [key, path] of eventPhotos) {
+      if (key.replace(/[-_]\d+$/, "") !== stop.photoKey || key === stop.photoKey) continue;
+      const mount = document.createElement("div");
+      mount.className = "photo-mount";
+      const extra = document.createElement("img");
+      extra.alt = stop.name + " (additional photo)";
+      extra.src = new URL(path, root).href;
+      mount.append(extra);
+      extraPhotos.append(mount);
+    }
     const photo = stop.photo || eventPhotos.get(stop.photoKey);
     image.hidden = !photo;
     placeholder.hidden = !!photo;
@@ -60,11 +87,12 @@
     find("#next").disabled = index === visible.length - 1;
     for (const [item, marker] of markers) {
       const active = item.includes(stop);
-      marker.setStyle({fillColor:active ? "#9e2762" : "#67416e", weight:active ? 4 : 2});
-      marker.setRadius(active ? 11 : 7);
+      marker.setStyle(active ? selectedStyle : markerStyle);
       if (active) marker.bringToFront();
     }
-    if (moveMap && map && stop.position) map.setView(stop.position, Math.max(map.getZoom(), 9));
+    if (!postcard.open) postcard.showModal();
+    postcard.scrollTop = 0;
+    if (map && stop.position) map.setView(stop.position, Math.max(map.getZoom(), 9));
   }
 
   let country = "All countries";
@@ -86,16 +114,29 @@
     for (const marker of markers.values()) marker.remove();
     markers.clear();
     strip.replaceChildren();
-    find(".postcard").hidden = !visible.length;
+    current = -1;
     find(".event-count").textContent = visible.length ? visible.length + (visible.length === 1 ? " event" : " events") : "No events match these filters.";
     const groups = new Map();
     visible.forEach((stop, index) => {
       const button = document.createElement("button");
       button.type = "button";
-      button.textContent = stop.name;
+      const photo = stop.photo || eventPhotos.get(stop.photoKey);
+      if (photo) {
+        const thumbnail = document.createElement("img");
+        thumbnail.loading = "lazy";
+        thumbnail.decoding = "async";
+        thumbnail.alt = "";
+        thumbnail.onerror = () => thumbnail.remove();
+        thumbnail.src = new URL(photo, root).href;
+        button.append(thumbnail);
+      }
+      const label = document.createElement("span");
+      label.textContent = stop.name;
+      button.append(label);
+      button.setAttribute("aria-haspopup", "dialog");
       button.title = stop.dates;
       button.setAttribute("aria-label", stop.name + ", " + stop.dates);
-      button.onclick = () => select(index, true);
+      button.onclick = () => select(index);
       strip.append(button);
       if (stop.position) {
         const key = stop.position.join(",");
@@ -104,43 +145,59 @@
       }
     });
     find(".atlas").hidden = !map || !groups.size;
-    find(".journal-spread").style.gridTemplateColumns = find(".atlas").hidden ? "1fr" : "";
     if (map && groups.size) {
       map.invalidateSize();
       for (const group of groups.values()) {
-        const marker = L.circleMarker(group[0].position, {color:"#fff8e8", fillOpacity:1}).addTo(map);
+        const marker = L.circleMarker(group[0].position, markerStyle).addTo(map);
         marker.bindTooltip(group.length === 1 ? group[0].name : group.length + " events · click to cycle");
         marker.on("click", () => {
           const next = (group.indexOf(visible[current]) + 1) % group.length;
-          select(visible.indexOf(group[next]), true);
+          select(visible.indexOf(group[next]));
         });
         markers.set(group, marker);
       }
       map.fitBounds([...groups.values()].map(group => group[0].position), {padding:[28,28], maxZoom:12});
     }
-    if (visible.length) select(0, false);
+
   }
   tripButtons.forEach(button => { button.onclick = () => { country = button.textContent; render(); }; });
   activity.onchange = render;
   month.onchange = render;
-  find("#prev").onclick = () => select(current - 1, true);
-  find("#next").onclick = () => select(current + 1, true);
+  find("#prev").onclick = () => select(current - 1);
+  find("#next").onclick = () => select(current + 1);
   function switchView(explore) {
     find(".overview").hidden = explore;
     find(".explorer").hidden = !explore;
     find("#overview-tab").setAttribute("aria-pressed", !explore);
     find("#map-tab").setAttribute("aria-pressed", explore);
     if (explore) render();
+    else player.replaceChildren();
   }
   find("#overview-tab").onclick = () => switchView(false);
   find("#map-tab").onclick = () => switchView(true);
-  journal.querySelectorAll("[data-country]").forEach(button => {
-    button.onclick = () => {
-      country = button.dataset.country;
-      activity.value = "All activities";
-      month.value = "";
-      switchView(true);
+  function openExplorer(selectedCountry, index = 0) {
+    country = selectedCountry;
+    activity.value = "All activities";
+    month.value = "";
+    switchView(true);
+    if (selectedCountry === "All countries") {
+      select(index);
+      find(".atlas").scrollIntoView({block:"start"});
+    } else {
       find(".explorer").scrollIntoView({block:"start"});
+    }
+  }
+  journal.querySelectorAll("[data-country]").forEach(button => {
+    button.onclick = () => openExplorer(button.dataset.country);
+  });
+  journal.querySelectorAll('a[href^="#event-"]').forEach(link => {
+    const index = stops.findIndex(stop => "#event-" + stop.photoKey === link.hash);
+    if (index < 0) return;
+    link.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      openExplorer("All countries", index);
     };
+    if (location.hash === link.hash) openExplorer("All countries", index);
   });
 })();

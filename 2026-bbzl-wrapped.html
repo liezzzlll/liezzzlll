@@ -11,7 +11,7 @@ permalink: /2026-bbzl-wrapped/
   <nav class="view-tabs" aria-label="Wrapped views"><button id="overview-tab" type="button" aria-pressed="true">Overview</button><button id="map-tab" type="button" aria-pressed="false">Explore the map</button></nav>
   <div class="overview">
     <section class="billing"><h2>Behind the decks &amp; on stage</h2>
-      <p class="lead-stat"><strong>8</strong> performance events</p>
+      <p class="lead-stat"><strong>8</strong> performance events + <strong>1</strong> upcoming</p>
       <p>I DJ’d at seven events and performed a pole piece to a track I produced.</p>
 <div class="performance-photos">
 <figure><a href="{{ '/assets/img/wrapped-2026/events/2026-10-03-not-h3re-friends.webp' | relative_url }}"><img width="899" height="1200" src="{{ '/assets/img/wrapped-2026/events/2026-10-03-not-h3re-friends.webp' | relative_url }}" alt="bbzl at the decks under the red lights at SOE"></a><figcaption>NOT H3RE & Friends</figcaption></figure>
@@ -19,7 +19,8 @@ permalink: /2026-bbzl-wrapped/
 <figure><a href="{{ '/assets/img/wrapped-2026/events/2026-04-15-splash-showcase-high-times.webp' | relative_url }}"><img width="800" height="1200" src="{{ '/assets/img/wrapped-2026/events/2026-04-15-splash-showcase-high-times.webp' | relative_url }}" alt="bbzl performing on pole in pink heels at Splash Showcase"></a><figcaption>Splash Showcase</figcaption></figure>
 <figure><a href="{{ '/assets/img/wrapped-2026/outdoor-lyra.webp' | relative_url }}"><img width="551" height="1200" src="{{ '/assets/img/wrapped-2026/outdoor-lyra.webp' | relative_url }}" alt="An inverted lyra pose on an outdoor rig among bamboo"></a><figcaption>On the lyra</figcaption></figure>
 </div>
-      <details><summary>My 2026 performance credits</summary><ul class="credits"><li><time>11/21/2026</time><span><strong>DJ&#x27;d GLOW Fest</strong><br>Returning GLOW Fest DJ · GLOW Fitness</span></li>
+      <details><summary>My 2026 performance credits</summary><ul class="credits"><li><time>12/10/2026</time><span><strong>Aerial Charity Showcase</strong><br>Upcoming lyra performance &middot; The Eagle&#x27;s Dare</span></li>
+<li><time>11/21/2026</time><span><strong>DJ&#x27;d GLOW Fest</strong><br>Returning GLOW Fest DJ · GLOW Fitness</span></li>
 <li><time>11/19/2026</time><span><strong>Low End Legion at SOE</strong><br>One-hour DJ set · SOE</span></li>
 <li><time>10/24/2026</time><span><strong>DJ&#x27;d a 65th birthday party</strong><br>Private birthday DJ set · Apex, NC</span></li>
 <li><time>10/3/2026</time><span><strong>NOT H3RE &amp; Friends</strong><br>Opening DJ set · SOE</span></li>
@@ -30,7 +31,7 @@ permalink: /2026-bbzl-wrapped/
       <a class="booking" href="mailto:lifeofliezzzlll@gmail.com">Get in touch about booking bbzl ↗</a>
     </section>
     <div class="side-cards">
-      <details><summary><strong>5</strong> music festivals attended</summary><ul><li>Casual Campout</li><li>Bonnaroo Music Festival</li><li>Carolina Open Air for Katty&#x27;s Birthday</li><li>Secret Dreams Music and Arts Festival</li><li>Seven Stars Festival</li></ul></details>
+      <details><summary><strong>5</strong> music festivals attended</summary><ul><li><a href="#event-2026-05-01-casual-campout">Casual Campout</a></li><li><a href="#event-2026-06-10-bonnaroo-music-festival">Bonnaroo Music Festival</a></li><li><a href="#event-2026-08-28-carolina-open-air-for-katty-s-birthday">Carolina Open Air for Katty&#x27;s Birthday</a></li><li><a href="#event-2026-09-03-secret-dreams-music-and-arts-festival">Secret Dreams Music and Arts Festival</a></li><li><a href="#event-2026-10-09-seven-stars-festival">Seven Stars Festival</a></li></ul></details>
       <details><summary><strong>15</strong> pieces I wrote</summary><p>13 for The Daily Frequency · 2 on this blog</p><ul><li><a href="https://thedailyfrequency.com/2026/01/14/griz-seven-stars-seven-pillars-2/">Seven Stars, Seven Pillars: How GRiZ’s Cosmic Return Created My Favorite Festival Experience</a></li>
 <li><a href="https://thedailyfrequency.com/2026/04/30/bonnaroo-festival-prep-essentials/">Prepping For Bonnaroo Music Festival: A Ritual Before the Farm</a></li>
 <li><a href="https://thedailyfrequency.com/interviews/pretence-outcast-hypnovizion/">Pretence Talks New Single ‘Outcast,’ Authenticity, and Finding His Place in Bass Music</a></li>
@@ -61,15 +62,19 @@ permalink: /2026-bbzl-wrapped/
     <label>Month <select class="month"><option value="">All months</option><option value="1">January</option><option value="2">February</option><option value="3">March</option><option value="4">April</option><option value="5">May</option><option value="6">June</option><option value="7">July</option><option value="8">August</option><option value="9">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select></label>
   </div>
   <p class="event-count" role="status"></p>
-  <div class="journal-spread">
     <div class="atlas"><div id="journal-map" aria-label="Map of events"></div><small>Approximate stop locations</small></div>
-    <article class="postcard" aria-live="polite">
+  <nav class="stop-strip" aria-label="Event photos in date order"></nav>
+  <dialog class="postcard" aria-labelledby="event-title">
+      <form method="dialog"><button type="submit" autofocus>Close &times;</button></form>
       <div class="photo-mount"><span>Photo goes here</span><img hidden alt=""></div>
-      <h2></h2><time></time><p class="place"></p><p class="caption"></p>
+      <h2 id="event-title" aria-live="polite"></h2><time></time><p class="place"></p><p class="caption"></p>
+      <div class="set-player"></div>
+      <template id="trappybbzl-set">
+        <iframe title="BBZL - Trappybbzl set on SoundCloud" width="100%" height="300" style="border:0" scrolling="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2444629113&amp;color=%23ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=true"></iframe>
+        <small><a href="https://soundcloud.com/liezzzlll" target="_blank" rel="noopener">BBZL</a> &middot; <a href="https://soundcloud.com/liezzzlll/trappybbzl-set" target="_blank" rel="noopener">Trappybbzl set</a></small>
+      </template>
       <div class="paging"><button type="button" id="prev">Previous stop</button><button type="button" id="next">Next stop</button></div>
-    </article>
-  </div>
-  <nav class="stop-strip" aria-label="Events in date order"></nav>
+  </dialog>
   </div>
   <p class="journal-status" role="status"></p><noscript>Enable JavaScript to explore the year in review.</noscript>
 </section>

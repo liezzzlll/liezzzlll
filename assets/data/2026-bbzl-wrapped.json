@@ -556,21 +556,6 @@
   {
     "event": "Seven Stars Festival",
     "name": "Seven Stars Festival",
-    "place": "En route",
-    "dates": "10/8/2026 - 10/9/2026",
-    "country": "United States",
-    "activities": [
-      "Travel"
-    ],
-    "caption": "Left Trampled by Turtles early, finished packing up, took a quick nap, and started my 5 hr communite to VA! Meeting up at our friend's house since I'm leaving my car at her house and riding in with a friend!",
-    "position": null,
-    "photo": "",
-    "alt": "",
-    "photoKey": "2026-10-08-seven-stars-festival"
-  },
-  {
-    "event": "Seven Stars Festival",
-    "name": "Seven Stars Festival",
     "place": "1510 Diggs Mountain Rd, Arrington, VA 22922",
     "dates": "10/9/2026 - 10/12/2026",
     "country": "United States",
@@ -641,6 +626,24 @@
     "photoKey": "2026-10-19-a-very-fall-era"
   },
   {
+    "event": "The Hip Abduction",
+    "name": "The Hip Abduction",
+    "place": "Greenfield Lake Amphitheater",
+    "dates": "10/21/2026",
+    "country": "United States",
+    "activities": [
+      "Music & festivals"
+    ],
+    "caption": "Impromptu concert night with Carly and Brooke.",
+    "position": [
+      34.2,
+      -77.94
+    ],
+    "photo": "",
+    "alt": "",
+    "photoKey": "2026-10-21-hip-abduction"
+  },
+  {
     "event": "DJ'd a 65th birthday party",
     "name": "DJ'd a 65th birthday party",
     "place": "Apex, NC",
@@ -691,6 +694,24 @@
     "photo": "",
     "alt": "",
     "photoKey": "2026-10-31-italy-for-mel-spencer-s-wedding"
+  },
+  {
+    "event": "Italy for Mel & Spencer's Wedding",
+    "name": "Colosseum",
+    "place": "Colosseum",
+    "dates": "11/1/2026",
+    "country": "Italy",
+    "activities": [
+      "Travel"
+    ],
+    "caption": "",
+    "position": [
+      41.8902,
+      12.4922
+    ],
+    "photo": "",
+    "alt": "",
+    "photoKey": "2026-11-01-colosseo"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -748,24 +769,6 @@
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
-    "name": "Rome, Italy",
-    "place": "Rome, Italy",
-    "dates": "11/3/2026",
-    "country": "Italy",
-    "activities": [
-      "Travel"
-    ],
-    "caption": "Swapping Rome for Umbria! Our train to Foligno left from here.",
-    "position": [
-      41.901,
-      12.501
-    ],
-    "photo": "",
-    "alt": "",
-    "photoKey": "2026-11-03-roma-termini"
-  },
-  {
-    "event": "Italy for Mel & Spencer's Wedding",
     "name": "Villa San Crispolto",
     "place": "Villa San Crispolto",
     "dates": "11/3/2026 - 11/7/2026",
@@ -803,6 +806,24 @@
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
+    "name": "Florence, Italy",
+    "place": "Florence, Italy",
+    "dates": "11/7/2026 - 11/9/2026",
+    "country": "Italy",
+    "activities": [
+      "Travel"
+    ],
+    "caption": "",
+    "position": [
+      43.7696,
+      11.2558
+    ],
+    "photo": "",
+    "alt": "",
+    "photoKey": "2026-11-7-9-2026"
+  },
+  {
+    "event": "Italy for Mel & Spencer's Wedding",
     "name": "Galleria dell’Accademia",
     "place": "Galleria dell’Accademia",
     "dates": "11/8/2026",
@@ -818,24 +839,6 @@
     "photo": "",
     "alt": "",
     "photoKey": "2026-11-08-galleria-dellatmaccademia"
-  },
-  {
-    "event": "Italy for Mel & Spencer's Wedding",
-    "name": "Opera Theater Relais",
-    "place": "Opera Theater Relais",
-    "dates": "11/9/2026 - 11/11/2026",
-    "country": "Italy",
-    "activities": [
-      "Travel"
-    ],
-    "caption": "Back in Rome, this time solo. My home base for the last two nights of the trip.",
-    "position": [
-      41.901,
-      12.496
-    ],
-    "photo": "",
-    "alt": "",
-    "photoKey": "2026-11-09-opera-theater-relais"
   },
   {
     "event": "Italy for Mel & Spencer's Wedding",
@@ -871,7 +874,8 @@
     ],
     "photo": "",
     "alt": "",
-    "photoKey": "2026-11-19-low-end-legion-at-soe"
+    "photoKey": "2026-11-19-low-end-legion-at-soe",
+    "soundcloud": "trappybbzl-set"
   },
   {
     "event": "DJ'd GLOW Fest",
@@ -890,5 +894,23 @@
     "photo": "",
     "alt": "",
     "photoKey": "2026-11-21-dj-d-glow-fest"
+  },
+  {
+    "event": "Aerial Charity Showcase",
+    "name": "Aerial Charity Showcase",
+    "place": "The Eagle's Dare",
+    "dates": "12/10/2026",
+    "country": "United States",
+    "activities": [
+      "Performance"
+    ],
+    "caption": "Karina's showcase featuring many dancers from Wilmington, NC! I'm performing the lyra!",
+    "position": [
+      34.24,
+      -77.95
+    ],
+    "photo": "",
+    "alt": "",
+    "photoKey": "2026-12-10-aerial-charity-showcase"
   }
 ]

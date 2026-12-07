@@ -32,8 +32,8 @@
   const writing = find(".festival-writing");
   const articles = [...journal.querySelectorAll(".overview a[data-festival]")];
   const player = find(".set-player");
-  const markerStyle = {color:"#fff7fb", fillColor:"#421936", fillOpacity:1, weight:2, radius:8};
-  const selectedStyle = {...markerStyle, fillColor:"#b1135a", weight:3, radius:11};
+  const markerStyle = {color:"#fffaf3", fillColor:"#482519", fillOpacity:1, weight:2, radius:8};
+  const selectedStyle = {...markerStyle, fillColor:"#a53c13", weight:3, radius:11};
   const postcard = find(".postcard");
   postcard.addEventListener("close", () => {
     player.replaceChildren();

@@ -105,3 +105,8 @@
 body:has(dialog.postcard[open]) { overflow:hidden; }
 @media(max-width:960px) { #travel-journal .stop-strip { columns:3; } }
 @media(max-width:640px) { #travel-journal .stop-strip { columns:2; } }
+
+.festival-writing { margin:1.2rem 0; padding:1rem; background:#ffedf4; border-left:3px solid #dc99b7; }
+.festival-writing ul { margin:.5rem 0 0; padding-left:1.2em; }
+.festival-writing li + li { margin-top:.5rem; }
+.festival-writing a { color:#842456; text-decoration:underline; text-underline-offset:.15em; }

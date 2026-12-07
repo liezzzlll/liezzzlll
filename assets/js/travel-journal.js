@@ -29,6 +29,8 @@
     const match = path.split("/").pop().match(/^(.+)\.(?:jpe?g|png|webp)$/i);
     if (match) eventPhotos.set(match[1].toLowerCase(), path);
   }
+  const writing = find(".festival-writing");
+  const articles = [...journal.querySelectorAll(".overview a[data-festival]")];
   const player = find(".set-player");
   const markerStyle = {color:"#fff7fb", fillColor:"#421936", fillOpacity:1, weight:2, radius:8};
   const selectedStyle = {...markerStyle, fillColor:"#b1135a", weight:3, radius:11};
@@ -58,6 +60,23 @@
     find(".postcard time").textContent = stop.dates;
     find(".place").textContent = [stop.place === stop.name ? stop.event : stop.place, ...stop.activities].filter(Boolean).join(" · ");
     find(".caption").textContent = stop.caption;
+    const related = articles.filter(link => link.dataset.festival === stop.photoKey);
+    writing.hidden = related.length === 0;
+    const list = writing.querySelector("ul");
+    list.replaceChildren();
+    if (related.length) {
+      writing.querySelector("strong").textContent = related.length === 1
+        ? "I wrote this for The Daily Frequency"
+        : "I wrote these for The Daily Frequency";
+      for (const article of related) {
+        const item = document.createElement("li");
+        const link = article.cloneNode(true);
+        link.target = "_blank";
+        link.rel = "noopener";
+        item.append(link);
+        list.append(item);
+      }
+    }
     player.replaceChildren();
     if (stop.soundcloud === "trappybbzl-set") {
       player.append(find("#trappybbzl-set").content.cloneNode(true));

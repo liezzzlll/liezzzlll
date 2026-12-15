@@ -1,0 +1,32 @@
+.letters{max-width:760px;margin:clamp(8rem,15vw,11rem) auto 4rem;padding:clamp(1.3rem,5vw,3.6rem);background:#fffdf8;color:var(--ink);border:1px solid var(--rule);box-shadow:0 9px 32px #673f2610,4px 5px 0 -1px #f6e9de,4px 5px 0 var(--rule);font:1.08rem/1.55 var(--serif);position:relative}
+.letters::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:repeating-linear-gradient(-55deg,#ae6553 0 12px,transparent 12px 24px,#93a39a 24px 36px,transparent 36px 48px);opacity:.76}
+.letterhead{position:relative;padding-right:26%;margin-bottom:1.35rem}
+.letters .postmark{font: .71rem/1.5 'Courier New',monospace;letter-spacing:.17em;text-transform:uppercase;color:#9c503c;margin:0 0 .85rem}
+.letters h1{font:italic clamp(3rem,6.6vw,4.65rem)/.98 var(--serif);letter-spacing:-.055em;color:inherit;margin:0}
+.letters h1 span{display:block;color:#a14e3e}
+.stamp{position:absolute;right:2%;top:3%;width:18%;background:#f3d9ce;transform:rotate(8deg);padding:9px;color:#653e31;text-align:center;outline:3px dotted #fffdf8;outline-offset:-2px;box-shadow:0 1px 4px #5e422122}
+.stamp img{width:100%;height:auto;display:block;filter:sepia(.32)}
+.stamp span{display:block;font:italic clamp(.6rem,1.2vw,.87rem)/1.2 var(--serif);padding-top:4px}
+.stamp svg{position:absolute;left:-58%;bottom:9%;width:112%;transform:rotate(-19deg);opacity:.7}
+.letters .letter-intro{margin:.8rem 0;font:inherit}
+.letter-intro em{font-size:1.28em}
+.letters form{margin-top:1.75rem;border-top:1px dashed #ceaa98;padding-top:1.55rem}
+.letter-fields,.letter-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.letters label,.letters legend{font:italic 1.14rem/1.4 var(--serif);margin:0;color:inherit}
+.letter-fields input{display:block;width:100%;border:0;border-radius:0;border-bottom:1px solid #ba9786;padding:.6rem .15rem;background:transparent;color:inherit;font:1rem/1.5 var(--serif)}
+.letter-fields input::placeholder{color:#826e64}
+.letters fieldset{margin:1.65rem 0;padding:0;border:0;min-width:0}
+.letters legend{margin-bottom:.6rem}
+.letter-options{gap:.12rem 1rem}
+.letter-options label{display:flex;align-items:center;gap:.6rem;cursor:pointer;font:1rem/1.3 var(--serif);min-height:2.14rem}
+.letter-options label:first-child{grid-column:1/-1;color:#944c39;font-style:italic}
+.letter-options input{width:1.1rem;height:1.1rem;accent-color:#a85646;flex:none;margin:0}
+.letters button{background:#994c3c;color:#fffdf8;border:0;padding:.8rem 2rem;border-radius:2rem;font:italic 1.23rem/1.3 var(--serif);display:block;margin:auto;cursor:pointer}
+.letters button:hover{background:#743628}
+.letters button:disabled{opacity:.65;cursor:wait}
+.letters .fineprint,.letters .letter-fallback,.letters #letter-result{text-align:center;font:italic .96rem/1.45 var(--serif);color:var(--muted-ink);margin:1rem auto 0;max-width:29rem}
+.letters #letter-result:not(:empty){font-size:1.18rem;color:#883f30}
+.letter-fallback a{color:#8d412e;text-decoration:underline}
+.letters-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+@media(max-width:810px){.letters{margin-inline:1rem}}
+@media(max-width:610px){.letter-fields,.letter-options{grid-template-columns:1fr}.letter-options label{min-height:2.7rem}.letters h1{font-size:clamp(2.1rem,9vw,3.3rem)}.stamp{width:22%;padding:6px;right:0}.stamp span{display:none}.letters .postmark{font-size:.6rem;letter-spacing:.09em}.letters{margin-top:7rem;font-size:1rem}.letterhead{padding-right:24%}.letters button{width:100%;padding-inline:.4rem}}

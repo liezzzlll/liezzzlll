@@ -4,7 +4,7 @@ title: About me
 subtitle: What's the meaning of all dis?!?!
 ---
 
-> Dear reader, before proceeding, I want to be transparent and share that I use an AI tool to help me with this lil' passion project.  My writing is adjusted by an AI tool to help ensure I'm conveying my thoughts clearly and concisely. Rest assured, all content and posts are written solely by me—AI mostly helps with grammar and flow. In the [poetry section](https://liezzzlll.github.io/liezzzlll/poetry/), I work to preserve my unique voice, though I still use an AI tool for rewording ideas. 
+> Dear reader, a lil’ note about this passion project of mine! I use AI to help me brainstorm, turn some of my brain dumps into drafts, and edit for grammar and flow. With my [poetry]({{ '/poetry' | relative_url }}), I mostly use it to play around with different ways of wording an idea. I also have an AI coding companion who helps me figure out how to make the things I dream up for this website actually work lol.
 
 Oookie! Now that _**that**_ is out of the way, lemme tell you about my silly little portfolio by asking this question first: would you consider _the internet_ and _the act of being online_ a third space? I feel like it kinda plays that role. So, in a way, whenever we're online, we're walking into a new realm, getting teleported into a different place! If that's the case, our "internet personas" can either be a direct, or close reflection of our physical, human body...**or** ... I guess you can rebuild your lil online persona to be someone completely different, and in some cases, even completely anonymous. 
 <div id="thirdspace">
@@ -16,11 +16,27 @@ I would do my time here on Earth a disservice if I acted any different from who 
 Does that make sense?\
 It makes sense to me...
 
+## How I built my lil’ corner of the internet
+
+I started working on this website in January 2024 with very limited coding knowledge and a whole lot of curiosity. On February 23, I pushed it live and very eloquently announced to the e-world, [“Wheeee!! I have a website!”]({{ '/2024-02-23-wheeee/' | relative_url }})
+
+I just reread that post and the very first thing on my to-do list was to make a SoundCloud so I could share my original music here. [Look, past me, we did it!!!]({{ '/music' | relative_url }})
+
+For my fellow nerds who are curious about how this works, I forked [Beautiful Jekyll](https://github.com/daattali/beautiful-jekyll), an open-source theme by Dean Attali. Basically, I made [my own copy of the code on GitHub](https://github.com/liezzzlll/liezzzlll) and started tinkering with the layouts, colors, and functionality to my heart’s content.
+
+I write my blog posts in Markdown, and Jekyll, a static site generator built with Ruby, turns them into webpages using the layouts I’ve customized. Along the way, I got acquainted with the wonderful world of Ruby gems (little packages of reusable code) and Bundler, which keeps track of the ones my site needs. Whenever I push changes to the site’s `master` branch, GitHub Actions builds the site and publishes it on GitHub Pages.
+
+Somewhere along the way, I started having just as much fun making the website as I did making the things I wanted to put on it. Like, what if I could scroll through [photos from my camera roll that 17-year-old me would’ve reblogged]({{ '/tumblresque/' | relative_url }})? Or what if I took my love for data visualization and made [an interactive map of my sidequests]({{ '/2026-bbzl-wrapped/' | relative_url }})?
+
+Turns out web development is yet another hobby of mine. Who could’ve possibly seen this coming lol.
+
+## Anyway, back to the art!
+
 Being creative is the ability to express ourselves beyond words, beyond sight, beyond sound... being creative is the ability to fully express!
 
 As I grow <s>older</s> wiser, I'm learning to embrace this about myself.   
 
-> "The privelege of a liftime is being who you are"\
+> "The privilege of a lifetime is being who you are"\
 > -Joseph Campbell
 
 <div id="beyou">

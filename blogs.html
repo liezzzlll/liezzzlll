@@ -1,0 +1,44 @@
+---
+layout: page
+title: Blogs
+permalink: /blogs/
+---
+
+<style>
+  .blog-archive { padding: 0; margin: 0 auto 3rem; list-style: none; }
+  .blog-archive li { border-top: 1px solid var(--rule); }
+  .blog-archive a {
+    display: grid;
+    grid-template-columns: clamp(5rem, 19vw, 9rem) minmax(0, 1fr);
+    gap: clamp(1rem, 3vw, 1.8rem);
+    align-items: center;
+    padding: 1.3rem 0;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .blog-archive img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: .35rem; }
+  .blog-archive .blog-copy { grid-column: 2; overflow-wrap: anywhere; }
+  .blog-archive time { display: block; font: .85rem/1.4 var(--serif); color: var(--muted-ink); }
+  .blog-archive h2 { margin: .25rem 0; font: italic 400 clamp(1.4rem, 3vw, 2rem)/1.15 var(--serif); letter-spacing: -.025em; color: inherit; }
+  .blog-archive p { margin: .4rem 0 0; font: 1.05rem/1.4 var(--serif); color: var(--muted-ink); }
+  .blog-archive a:hover h2, .blog-archive a:focus-visible h2 { color: #93472f; text-decoration: underline; text-decoration-thickness: 1px; }
+</style>
+
+<ol class="blog-archive" role="list">
+  {% for post in site.posts %}
+    {% assign thumbnail = post.thumbnail-img | default: post.cover-img %}
+    {% unless post.thumbnail-img %}
+      {% if post.cover-img.first %}{% assign thumbnail = post.cover-img[0].first.first %}{% endif %}
+    {% endunless %}
+    <li>
+      <a href="{{ post.url | relative_url }}">
+        {% if thumbnail %}<img src="{{ thumbnail | relative_url | escape }}" alt="" loading="lazy">{% endif %}
+        <div class="blog-copy">
+          <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+          <h2>{{ post.title | strip_html | escape_once }}</h2>
+          {% if post.subtitle %}<p>{{ post.subtitle | strip_html | escape_once }}</p>{% endif %}
+        </div>
+      </a>
+    </li>
+  {% endfor %}
+</ol>

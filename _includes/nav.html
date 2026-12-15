@@ -29,6 +29,12 @@
             <a class="nav-link" href="{{ link[1] | relative_url }}">{{ link[0] }}</a>
           </li>
         {%- endif -%}
+        {% if link[0] == "About Me" and site.navbar-links.Blogs == nil %}
+          {% comment %}The preview server caches navbar settings until restart.{% endcomment %}
+          <li class="nav-item">
+            <a class="nav-link" href="{{ '/blogs/' | relative_url }}">Blogs</a>
+          </li>
+        {% endif %}
       {%- endfor -%}
       {% if site.post_search %}
         <li class="nav-item">

@@ -1,0 +1,6 @@
+<template id="event-photo-files">
+    {% for file in site.static_files %}{% if file.path contains '/assets/img/wrapped-2026/events/' %}
+    <span data-file="{{ file.path | escape }}"></span>
+    {% endif %}{% endfor %}
+  </template>
+  

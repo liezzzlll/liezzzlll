@@ -1,0 +1,58 @@
+.bbzl {margin:0 auto 4rem;color:var(--ink)}
+.bbzl a {color:#8b442f;text-decoration:underline;text-underline-offset:.22em}
+.bbzl section {margin-bottom:2.6rem}
+.bbzl h2 {font:italic 400 clamp(2rem,4vw,2.7rem)/1.15 var(--serif);letter-spacing:-.04em;margin:0 0 .65rem;color:inherit}
+.bbzl .sleeve {display:block;position:relative;isolation:isolate}
+.bbzl img {display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:3px;box-shadow:0 3px 9px #49281d22}
+.bbzl .feature {display:grid;grid-template-columns:38% 1fr;gap:6%;align-items:center;padding:clamp(1.1rem,4vw,2.2rem);background:linear-gradient(120deg,#f2d5c3,#f7e9db);border-radius:10px}
+.bbzl .feature .sleeve {width:78%;transform:rotate(-4deg)}
+.bbzl .feature .sleeve:after {content:"";position:absolute;z-index:-1;inset:2% -28% 2% 32%;border-radius:50%;background:radial-gradient(circle,#fceedd 2%,#b77056 2.5% 31%,transparent 32%),repeating-radial-gradient(circle,#fff1 0 1px,transparent 1px 3px),conic-gradient(#201a17,#554542,#201a17 42%,#161211,#52433d,#201a17);box-shadow:2px 4px 8px #41261744}
+.bbzl .feature img {box-shadow:1px 6px 16px #49281d44}
+.bbzl small {font:600 .72rem/1.4 system-ui;letter-spacing:.16em;text-transform:uppercase;color:#854632}
+.bbzl .feature h2 {margin:.55rem 0 1.25rem;font-size:clamp(2rem,4.4vw,3.25rem)}
+.bbzl .row-track {border-top:1px solid var(--rule)}
+.bbzl .select-track {background:none;border:0;padding:1rem 0;display:grid;grid-template-columns:clamp(3.6rem,10vw,5rem) 1fr 2rem;gap:clamp(.8rem,3vw,1.5rem);align-items:center;width:100%;text-align:left;color:inherit;font:400 clamp(1.1rem,2.5vw,1.4rem)/1.3 var(--serif)}
+.bbzl .select-track:after {content:'+';border:1px solid #cba796;border-radius:50%;font:1.45rem/1.85rem var(--serif);text-align:center;color:#854632}
+.bbzl .select-track[aria-expanded=true]:after {content:'−'}
+.bbzl .select-track:hover:after,.bbzl .select-track[aria-expanded=true]:after {background:#854632;color:white}
+.bbzl iframe {display:block;width:100%;height:166px;border:none;border-radius:5px}
+.bbzl .player {font-size:.94rem;padding-bottom:1rem}
+.bbzl .feature .player {padding:0}
+.bbzl .player a {display:inline-block;margin-top:.6rem}
+.bbzl .profile {display:block;text-align:center;font-style:italic;font-size:1.25rem}
+@media(max-width:680px){
+ .bbzl .feature {display:block;text-align:center}
+ .bbzl .feature .sleeve {width:min(58%,195px);margin:.6rem auto 1.6rem;left:-7%}
+}
+
+.music-year {margin:4rem auto;color:var(--ink)}
+.music-year header {text-align:center;margin-bottom:2rem}
+.music-year small {font:600 .75rem/1.5 system-ui;color:#854632;letter-spacing:.15em;text-transform:uppercase}
+.music-year h2 {font:italic 400 clamp(2.5rem,6vw,4rem)/1.1 var(--serif);letter-spacing:-.045em;color:inherit;margin:.4rem auto}
+.music-year details {border-top:1px solid var(--rule);padding:1.2rem 0}
+.music-year summary {display:flex;gap:.6rem;align-items:center;cursor:pointer;list-style:none;font:italic 400 clamp(1.3rem,4vw,1.9rem)/1.2 var(--serif)}
+.music-year summary::-webkit-details-marker {display:none}
+.music-year summary span {font:1rem var(--serif);color:#854632}
+.music-year summary:after {content:'+';margin-left:auto;color:#854632}
+.music-year details[open] summary:after {content:'−'}
+.music-year ul {list-style:none;margin:1rem 0;padding:0}
+.music-year a {color:#854632;text-underline-offset:.18em}
+.music-year .music-events li a {display:flex;align-items:center;padding:.6rem 0;gap:1rem;color:inherit;text-decoration:none}
+.music-year .music-events li a:after {content:'↗';margin-left:auto;color:#854632}
+.music-year img {width:clamp(4rem,12vw,5.5rem);aspect-ratio:1;object-fit:cover;border-radius:4px}
+.music-year strong {display:block;font:400 1.23rem/1.2 var(--serif)}
+.music-year strong+span {display:block;font:.95rem/1.4 var(--serif);margin-top:.3rem;color:var(--muted-ink)}
+.music-year li a:hover strong {text-decoration:underline}
+.music-year .writing li {padding:.6rem 0;font-size:1.1rem}
+.music-year .booking,.music-year .full-year {display:block;text-align:center;font-style:italic;margin-top:1rem}
+.music-year .full-year {border-top:1px solid var(--rule);padding-top:1.6rem}
+
+.music-intro {margin:0 auto 2.5rem;color:var(--ink);font:1rem/1.65 var(--serif)}
+.music-intro p {margin:0 0 1rem}
+.music-intro ul {padding-left:1.35rem;margin:0 0 1rem}
+.music-intro li {margin:.25rem 0}
+.music-intro li::marker {color:var(--clay)}
+.music-intro a {color:#854632;text-decoration:underline;text-underline-offset:.17em}
+.music-intro li a {font-weight:bold}
+.music-intro em {color:var(--muted-ink);font-size:.9375rem}
+.bbzl section[id],#my-year-in-music {scroll-margin-top:7rem}

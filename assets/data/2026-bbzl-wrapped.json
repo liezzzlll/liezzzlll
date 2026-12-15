@@ -33,6 +33,7 @@
     ],
     "photo": "",
     "alt": "",
+    "dj": true,
     "photoKey": "2026-02-07-lovesick-showcase"
   },
   {
@@ -87,6 +88,7 @@
     ],
     "photo": "",
     "alt": "",
+    "dj": true,
     "photoKey": "2026-04-18-dj-d-a-grand-opening"
   },
   {
@@ -178,6 +180,7 @@
     ],
     "photo": "",
     "alt": "",
+    "dj": true,
     "photoKey": "2026-06-02-whitney-s-birthday-splash-showcase-dj-d-at-open-deck"
   },
   {
@@ -240,7 +243,7 @@
     "activities": [
       "Travel"
     ],
-    "caption": "First home base after the long journey from Wilmington! Two nights in Cebu before flying to Siargao. We passed through Cebu again on July 10 and July 30.",
+    "caption": "First home base after the long journey from Wilmington! Two nights in Cebu before flying to Siargao. I passed through Cebu again on my way back home on July 30.",
     "position": [
       10.32,
       123.91
@@ -515,6 +518,7 @@
     ],
     "photo": "",
     "alt": "bbzl at the decks under the red lights at SOE",
+    "dj": true,
     "photoKey": "2026-10-03-not-h3re-friends"
   },
   {
@@ -660,6 +664,7 @@
     ],
     "photo": "",
     "alt": "",
+    "dj": true,
     "photoKey": "2026-10-24-dj-d-a-65th-birthday-party"
   },
   {
@@ -874,6 +879,7 @@
     ],
     "photo": "",
     "alt": "",
+    "dj": true,
     "photoKey": "2026-11-19-low-end-legion-at-soe",
     "soundcloud": "trappybbzl-set"
   },
@@ -893,6 +899,7 @@
     ],
     "photo": "",
     "alt": "",
+    "dj": true,
     "photoKey": "2026-11-21-dj-d-glow-fest"
   },
   {
@@ -904,13 +911,13 @@
     "activities": [
       "Performance"
     ],
-    "caption": "Karina's showcase featuring many dancers from Wilmington, NC! I'm performing the lyra! Future event! Will update soon!",
+    "caption": "I performed on the lyra alongside fellow Wilmington dancers at Karina's charity showcase!",
     "position": [
       34.24,
       -77.95
     ],
-    "photo": "",
-    "alt": "",
+    "photo": "assets/img/wrapped-2026/charity-showcase.png",
+    "alt": "My lyra performance at the Aerial Charity Showcase at The Eagle's Dare",
     "photoKey": "2026-12-10-aerial-charity-showcase"
   }
 ]

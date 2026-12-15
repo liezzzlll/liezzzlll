@@ -217,6 +217,9 @@
       event.preventDefault();
       openExplorer("All countries", index);
     };
-    if (location.hash === link.hash) openExplorer("All countries", index);
+
   });
+  // Links from Music can point to any postcard, including concerts.
+  const linkedStop = stops.findIndex(stop => location.hash === "#event-" + stop.photoKey);
+  if (linkedStop >= 0) openExplorer("All countries", linkedStop);
 })();
